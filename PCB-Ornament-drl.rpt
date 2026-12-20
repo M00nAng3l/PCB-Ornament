@@ -1,0 +1,26 @@
+Drill report for PCB-Ornament.kicad_pcb
+Created on 2026-12-20T18:24:48
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'PCB-Ornament-PTH-drl.gbr' contains
+    plated through holes:
+    =============================================================
+    T1  0.787mm  0.0310"  (16 holes))
+    T2  0.800mm  0.0315"  (14 holes))
+    T3  0.850mm  0.0335"  (3 holes))
+    T4  0.900mm  0.0354"  (20 holes))
+    T5  1.000mm  0.0394"  (4 holes))
+
+    Total plated holes count 57
+
+
+Drill file 'PCB-Ornament-NPTH-drl.gbr' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0
