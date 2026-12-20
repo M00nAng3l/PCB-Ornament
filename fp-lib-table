@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "KiCad") (type "KiCad") (uri "C:/Users/IsaMo/OneDrive/Documents/KiCad.pretty") (options "") (descr ""))
+	(lib (name "KiCADv6") (type "KiCad") (uri "C:/Users/IsaMo/OneDrive/Desktop/KiCADv6.pretty") (options "") (descr ""))
+	(lib (name "Library") (type "KiCad") (uri "C:/common_attachment/Library.pretty") (options "") (descr ""))
+)
