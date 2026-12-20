@@ -1,2 +1,3 @@
 # PCB-Ornament
 light up holiday ornament
+<img width="758" height="440" alt="image" src="https://github.com/user-attachments/assets/77769e04-9fbe-4774-a357-4f0e703182e2" />
